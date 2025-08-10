@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    height: 100%;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+/* header start */
+.header {
+    background: #fff;
+    padding: 30px 0;
+}
+
+.header__nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+.header__nav-list_item-link {
+    color: #808080;
+}
+
+.header__nav-list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 80px 0 30px;
+}
+/* header end */
+/* picture start */
+.header__nav-picture {
+    max-width: 1110px;
+    width: 100%;
+}
+
+.header__nav-picture img {
+    width: 100%;
+}
+/* picture end */
+/* chart   start */
+.header__nav-list2 {
+    max-width: 1110px;
+    width: 100%;
+    display: flex;
+    gap: 30px;
+
+}
+
+
+.header__nav-lorem {
+    background: #F0F0F0;
+    max-width: 730px;
+    padding: 50px 95px 51px 40px;
+    width: 100%;
+
+}
+
+
+.box h3 {
+    color: #4581B7;
+    font-size: 20px;
+    margin-bottom: 25px;
+
+}
+
+.box p {
+    color: #808080;
+    font-size: 16px;
+}
+
+.box2 {
+    width: 380px;
+    height: 420px;
+    background: #F0F0F0;
+    padding: 50px 24px 98px 40px;
+
+
+}
+
+.box2 h3 {
+    font-weight: 700;
+    font-size: 20px;
+    color: #4581B7;
+    margin-bottom: 25px;
+}
+
+.box2 p {
+    color: #808080;
+    margin-bottom: 51px;
+
+}
+
+.header__nav-list3 {
+    max-width: 1110px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header__nav-lorem2 {
+    background: #F0F0F0;
+    max-width: 1110px;
+    margin-top: 30px;
+    padding: 15px 40px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.box4{
+    gap: 10px;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.box4 h3 {
+    
+    text-align: right;
+    color: #808080;
+
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+
+
+}
+
+.box4 p {
+    text-align: right;
+    color: #808080;
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 100%;
+
+
+}
+
+.box2 a {
+    color: #808080;
+}
+
+.box4 a {
+    color: #808080;
+}
+/* chart end */
